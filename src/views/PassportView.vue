@@ -14,7 +14,13 @@
       <main class="passport-content">
         <section class="profile-block">
           <div class="avatar-wrap">
-            <div class="avatar-photo">AJ</div>
+            <div class="avatar-photo">
+              <img
+                src="/avatars/profile-random.jpg"
+                alt="Profile photo"
+                loading="lazy"
+              />
+            </div>
             <button type="button" class="camera-dot" aria-label="Edit profile image">+</button>
           </div>
           <h2>Alex Johnson</h2>

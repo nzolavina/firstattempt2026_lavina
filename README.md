@@ -67,10 +67,10 @@ Optional:
 
 
 <p>
-  <img src="docs/images/login.JPG" alt="Login" width="30%" />
-  <img src="docs/images/profile.JPG" alt="Profile" width="30%" />
-  <img src="docs/images/joblist.JPG" alt="Jobs" width="30%" />
-  <img src="docs/images/jobdetails.JPG" alt="Job Details" width="30%" />
-    <img src="docs/images/application.JPG" alt="Job Application" width="30%" />
+  <img src="images/login.JPG" alt="Login" width="30%" />
+  <img src="images/profile.JPG" alt="Profile" width="30%" />
+  <img src="images/joblist.JPG" alt="Jobs" width="30%" />
+  <img src="images/jobdetails.JPG" alt="Job Details" width="30%" />
+    <img src="images/application.JPG" alt="Job Application" width="30%" />
 
 </p>
